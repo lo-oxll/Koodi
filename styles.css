@@ -130,9 +130,8 @@ body {
   flex-direction: column;
   justify-content: center;
   gap: 2px;
-  height: 60px;
-  min-height: 0;
-  padding: 4px;
+  min-height: 60px;
+  padding: 6px 8px;
   text-align: center;
   font-size: 13px;
   border-radius: 999px;
@@ -144,11 +143,6 @@ body {
 
 .btn.loc .txt { align-items: center; }
 .btn.loc small { direction: rtl; text-align: center; font-size: 11px; line-height: 1.2; }
-
-.triple.five { grid-template-columns: repeat(6, 1fr); }
-.triple.five .loc { grid-column: span 2; }
-.triple.five .loc:nth-child(4) { grid-column: 2 / 4; }
-.triple.five .loc:nth-child(5) { grid-column: 4 / 6; }
 
 .btn.outlined { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
 
