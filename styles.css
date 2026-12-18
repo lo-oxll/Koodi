@@ -1,10 +1,11 @@
 :root {
-  --bg: #f8f4f1;
+  --bg: #fbf1f1;
   --card: #ffffff;
-  --ink: #161616;
-  --muted: #6f6a66;
-  --line: #ece5df;
-  --accent: #b8826a;
+  --ink: #0a0a0a;
+  --muted: #6b5d5d;
+  --line: #f0d9d9;
+  --accent: #f80501;
+  --accent-dark: #b00000;
   --radius: 16px;
 }
 
@@ -32,7 +33,7 @@ body {
   border-radius: 28px;
   padding: 40px 28px 28px;
   text-align: center;
-  box-shadow: 0 24px 60px rgba(60, 40, 30, .08);
+  box-shadow: 0 24px 60px rgba(176, 0, 0, .10);
   animation: rise .6s ease both;
 }
 
@@ -60,8 +61,8 @@ body {
 
 .section-title {
   font-size: 13px;
-  font-weight: 600;
-  color: var(--muted);
+  font-weight: 700;
+  color: var(--accent-dark);
   margin: 14px 0 8px;
   text-align: right;
 }
@@ -88,8 +89,8 @@ body {
 
 .btn:hover {
   transform: translateY(-2px);
-  border-color: var(--ink);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, .08);
+  border-color: var(--accent);
+  box-shadow: 0 10px 24px rgba(176, 0, 0, .14);
 }
 
 .btn:active { transform: translateY(0); }
@@ -106,7 +107,7 @@ body {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: var(--ink);
+  background: var(--accent-dark);
   color: #fff;
 }
 
@@ -137,7 +138,7 @@ body {
   border-radius: 999px;
 }
 
-.btn.loc .ico { width: 18px; height: 18px; background: none; color: var(--ink); }
+.btn.loc .ico { width: 18px; height: 18px; background: none; color: var(--accent-dark); }
 .btn.loc .ico svg { width: 16px; height: 16px; }
 .btn.loc .txt { line-height: 1.25; }
 
@@ -151,6 +152,12 @@ body {
 
 .btn.outlined { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
 
+.btn.outlined:not(.loc) { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+.btn.outlined:not(.loc) small { color: rgba(255, 255, 255, .85); }
+.btn.outlined:not(.loc) .ico { background: #fff; color: var(--accent-dark); }
+.btn.outlined:not(.loc):hover { background: #8c0000; border-color: #8c0000; box-shadow: 0 10px 24px rgba(176, 0, 0, .28); }
+.btn.outlined:not(.loc):focus-visible { outline-color: var(--ink); }
+
 .phone {
   display: flex;
   align-items: center;
@@ -162,7 +169,7 @@ body {
 }
 
 .phone .info { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; line-height: 1.35; text-align: right; }
-.phone .lbl { color: var(--muted); font-size: 12px; font-weight: 600; }
+.phone .lbl { color: var(--accent-dark); font-size: 12px; font-weight: 600; }
 
 .hours {
   display: flex;
@@ -182,7 +189,7 @@ body {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: var(--ink);
+  background: var(--accent-dark);
   color: #fff;
 }
 .hours .ico svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -207,13 +214,13 @@ body {
   display: grid;
   place-items: center;
   background: var(--bg);
-  color: var(--ink);
+  color: var(--accent-dark);
   border: 1px solid var(--line);
   text-decoration: none;
   transition: background .2s, color .2s;
 }
 
-.chip:hover { background: var(--ink); color: #fff; }
+.chip:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
 .chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
 .chip svg {
